@@ -85,7 +85,7 @@ one to use. The unsigned and signed APIs are identical. All functions also suppo
 | `h3_vertex_to_lng` | Convert a vertex ID to longitude |
 | `h3_vertex_to_latlng` | Convert a vertex ID to latitude/longitude coordinate |
 | `h3_is_valid_vertex` | True if passed a valid vertex ID |
-| `h3_edge_to_vertexex` | Convert edge to two vertexes |
+| `h3_edge_to_vertexes` | Convert edge to two vertexes |
 | `h3_is_valid_directed_edge` | True if passed a valid directed edge ID |
 | `h3_origin_to_directed_edges` | Get all directed edge IDs for a cell ID |
 | `h3_directed_edge_to_cells` | Convert a directed edge ID to origin/destination cell IDs |
