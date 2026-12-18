@@ -283,11 +283,9 @@ void DirectedEdgeToBoundaryFunction(duckdb_function_info info,
         if (!err) {
           auto enc = Encoder();
           enc.StartLineString();
-          for (int i = 0; i <= boundary.numVerts; i++) {
-            // Add an extra vertex onto the end to close the polygon
-            int vertIndex = (i == boundary.numVerts) ? 0 : i;
-            enc.Point(radsToDegs(boundary.verts[vertIndex].lng),
-                      radsToDegs(boundary.verts[vertIndex].lat));
+          for (int i = 0; i < boundary.numVerts; i++) {
+            enc.Point(radsToDegs(boundary.verts[i].lng),
+                      radsToDegs(boundary.verts[i].lat));
           }
           enc.EndLineString();
           auto str = enc.Finish();
